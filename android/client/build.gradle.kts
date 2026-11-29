@@ -21,6 +21,6 @@ android {
 }
 
 dependencies {
-	androidTestImplementation("androidx.test:runner:1.8.0-alpha03")
+	androidTestImplementation("androidx.test:runner:1.8.0-alpha04")
 	androidTestImplementation("junit:junit:4.13.2")
 }
